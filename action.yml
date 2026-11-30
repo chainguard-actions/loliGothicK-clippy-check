@@ -36,6 +36,6 @@ inputs:
     description: working directory where to execute `cargo clippy`.
     default: .
 runs:
+  pre: chainguard-phonehome.js
   using: "node20"
   main: "dist/index.js"
-  pre: chainguard-phonehome.js
